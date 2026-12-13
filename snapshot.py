@@ -5,7 +5,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 FILE = Path(__file__).parent / 'public' / 'data.json'
-FIELDS = ('id','company','title','city','family','evidence','url')
+FIELDS = ('id','company','title','city','region','family','evidence','url')
+REGIONS = {'Twin Cities', 'Greater Minnesota'}
 
 def validate(s):
     if not isinstance(s,dict) or date.fromisoformat(s['week']).weekday() != 0:
@@ -18,6 +19,8 @@ def validate(s):
     for r in s['roles']:
         if not all(isinstance(r[k],str) and r[k].strip() for k in FIELDS):
             raise ValueError('Role fields must be nonempty text')
+        if r['region'] not in REGIONS:
+            raise ValueError('Unknown Minnesota region: '+r['region'])
         u = urlsplit(r['url'])
         if u.scheme != 'https' or not u.hostname or u.username:
             raise ValueError('Use an HTTPS employer source URL')
@@ -31,6 +34,7 @@ def validate(s):
 def main():
     s = validate(json.loads(Path(sys.argv[1]).read_text()))
     data = json.loads(FILE.read_text())
+    # A second pass in the same week improves the baseline; it is not another trend point.
     by_week = {x['week']: x for x in data['snapshots']}
     by_week[s['week']] = s
     data['snapshots'] = [by_week[k] for k in sorted(by_week)]
