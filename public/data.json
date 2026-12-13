@@ -1,10 +1,174 @@
 {
-  "market": "Minneapolis–St. Paul",
+  "market": "Minnesota",
   "snapshots": [
     {
       "week": "2026-12-07",
-      "coverage": "Dec 13 starter sample of employer postings, weighted toward product roles. Not the entire market or a live jobs feed.",
+      "coverage": "Dec 13 statewide scan of employer postings. Locations are employer-listed and include remote-eligible roles. Twin Cities and Rochester employers dominate this sample; this is not a census or live feed.",
       "roles": [
+        {
+          "id": "target-r0000454429",
+          "company": "Target",
+          "title": "Engineer, Trend Brain",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Integrate new sources into a multi-agent system that supports retail trend research.",
+          "url": "https://corporate.target.com/jobs/w44/29/engineer-%E2%80%93-trend-brain-team-backend-genai",
+          "themes": [
+            "AI agents",
+            "Generative AI"
+          ],
+          "skills": [
+            "Backend engineering",
+            "Data integration"
+          ]
+        },
+        {
+          "id": "target-r0000481265",
+          "company": "Target",
+          "title": "Lead AI Engineer, Advanced AI",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Lead enterprise systems that use language models and classical ML together.",
+          "url": "https://corporate.target.com/jobs/w12/65/lead-ai-engineer-advanced-ai-gen-ai%2C-llm-ops%2C-applied-ml%2C-ml-ops-remote-eligible",
+          "themes": [
+            "Generative AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "LLMOps",
+            "MLOps"
+          ],
+          "work_mode": "Remote eligible"
+        },
+        {
+          "id": "target-r0000480043",
+          "company": "Target",
+          "title": "Lead Forward Deployed Engineer, AI Platforms",
+          "city": "Brooklyn Park",
+          "family": "Engineering",
+          "evidence": "Help deliver AI platforms across models, APIs, and ML operations.",
+          "url": "https://corporate.target.com/jobs/w00/43/lead-forward-deployed-engineer-fde-ai-platforms-ml%2C-llms%2C-apis%2C-ml-ops-remote-eligible",
+          "themes": [
+            "AI platforms"
+          ],
+          "skills": [
+            "MLOps",
+            "APIs",
+            "LLMs"
+          ],
+          "region": "Twin Cities",
+          "work_mode": "Remote eligible"
+        },
+        {
+          "id": "target-r0000454084",
+          "company": "Target",
+          "title": "Lead Full Stack Engineer, AI Platform",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build platform features for executing, evaluating, and monitoring agents.",
+          "url": "https://corporate.target.com/jobs/w40/84/lead-full-stack-engineer-ai-platform-team",
+          "themes": [
+            "AI agents",
+            "AI platforms"
+          ],
+          "skills": [
+            "Evaluation",
+            "Full-stack engineering"
+          ]
+        },
+        {
+          "id": "target-r0000478792",
+          "company": "Target",
+          "title": "Senior AI Engineer, Advanced AI",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build and maintain tested AI applications for internal business workflows.",
+          "url": "https://corporate.target.com/jobs/w87/92/sr-ai-engineer-advanced-ai-applied-ml%2C-gen-ai%2C-ml-ops",
+          "themes": [
+            "Generative AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "MLOps",
+            "Model integration"
+          ]
+        },
+        {
+          "id": "target-r0000454434",
+          "company": "Target",
+          "title": "Senior Applied Data Scientist, Experimentation",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Data Science",
+          "evidence": "Build individual personalization models and measure their performance.",
+          "url": "https://corporate.target.com/jobs/w44/34/sr-applied-data-scientist-1-1-personalization%2C-audience-and-experimentation-applied-ml%2C-pytoch%2C-a",
+          "themes": [
+            "Applied ML",
+            "Personalization"
+          ],
+          "skills": [
+            "Experimentation",
+            "PyTorch"
+          ]
+        },
+        {
+          "id": "target-r0000441173",
+          "company": "Target",
+          "title": "Senior Applied Data Scientist, Item Recommendations",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Data Science",
+          "evidence": "Develop and operate models for product recommendations.",
+          "url": "https://corporate.target.com/jobs/w11/73/sr-applied-data-scientist-personalization-applied-ml%2C-pytorch%2C-ml-ops",
+          "themes": [
+            "Applied ML",
+            "Personalization"
+          ],
+          "skills": [
+            "MLOps",
+            "PyTorch"
+          ]
+        },
+        {
+          "id": "target-r0000440807",
+          "company": "Target",
+          "title": "Senior Applied Data Scientist, Recommendation Systems",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Data Science",
+          "evidence": "Train and deploy deep-learning recommendation models.",
+          "url": "https://corporate.target.com/jobs/w08/07/sr-applied-data-scientist-personalization-applied-ml%2C-pytorch%2C-recsys",
+          "themes": [
+            "Applied ML",
+            "Personalization"
+          ],
+          "skills": [
+            "Recommendation systems",
+            "PyTorch"
+          ]
+        },
+        {
+          "id": "target-r0000482170",
+          "company": "Target",
+          "title": "Senior Engineer, Agentic Developer Platform",
+          "city": "Brooklyn Park",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build agent orchestration, evaluation, and monitoring for Target’s internal platform.",
+          "url": "https://corporate.target.com/jobs/w21/70/sr-engineer-agentic-developer-ai-platform-thinktank-java%2C-llms%2C-gen-ai",
+          "themes": [
+            "AI agents",
+            "AI platforms"
+          ],
+          "skills": [
+            "Evaluation",
+            "Observability"
+          ]
+        },
         {
           "id": "target-r0000481556",
           "company": "Target",
@@ -20,7 +184,8 @@
           "skills": [
             "Developer platforms",
             "Workflow automation"
-          ]
+          ],
+          "region": "Twin Cities"
         },
         {
           "id": "thomson-jreq204286",
@@ -37,7 +202,266 @@
           "skills": [
             "Identity & access",
             "Audit logging"
+          ],
+          "region": "Twin Cities"
+        },
+        {
+          "id": "thomson-jreq199409",
+          "company": "Thomson Reuters",
+          "title": "Senior Inference Engineer, AI",
+          "city": "Eagan",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Forecast AI compute capacity and move research models into production.",
+          "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Inference-Engineer---AI-I_JREQ199409",
+          "themes": [
+            "AI platforms"
+          ],
+          "skills": [
+            "Inference",
+            "Capacity planning"
+          ],
+          "closes_on": "2026-12-31"
+        },
+        {
+          "id": "optum-2394474",
+          "company": "Optum",
+          "title": "Associate AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build cloud-native agent and retrieval tools for enterprise workflows.",
+          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/associate-ai-ml-engineer/34088/104401357872",
+          "themes": [
+            "AI agents",
+            "Generative AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "RAG",
+            "LLMs"
           ]
+        },
+        {
+          "id": "optum-2399342",
+          "company": "Optum",
+          "title": "Lead AI/ML Engineer, Finance AI",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Lead engineering teams building agents for enterprise finance workflows.",
+          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/lead-ai-ml-engineer/34088/104446910176",
+          "themes": [
+            "AI agents",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Solution architecture",
+            "Technical leadership"
+          ]
+        },
+        {
+          "id": "optum-2405666",
+          "company": "Optum",
+          "title": "Lead AI/ML Engineer, Office of AI",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Operate the platform behind healthcare agents and provide secure access to models.",
+          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/lead-ai-ml-engineer/34088/104194523472",
+          "themes": [
+            "AI agents",
+            "AI platforms",
+            "AI governance"
+          ],
+          "skills": [
+            "Inference",
+            "Platform engineering"
+          ]
+        },
+        {
+          "id": "optum-2391412",
+          "company": "Optum",
+          "title": "Lead AI/ML Engineer, Optum Health",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Lead applied healthcare ML work; the requirements span speech, recommendations, and other model types.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-engineer-optumhealth-eden-prairie/34088/102860576336",
+          "themes": [
+            "Healthcare AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "NLP",
+            "Recommendation systems"
+          ]
+        },
+        {
+          "id": "optum-2393932",
+          "company": "Optum",
+          "title": "Lead AI/ML Engineer, Optum Insight",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Lead delivery of enterprise models with reliability and responsible-AI requirements.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-engineer-office-based-eden-prairie-mn/34088/102958122480",
+          "themes": [
+            "Applied ML",
+            "AI governance"
+          ],
+          "skills": [
+            "Production ML",
+            "Technical leadership"
+          ],
+          "work_mode": "On-site"
+        },
+        {
+          "id": "optum-2399100",
+          "company": "Optum",
+          "title": "Lead AI/ML Platform Engineer",
+          "city": "Eden Prairie",
+          "family": "Engineering",
+          "evidence": "Lead development on an enterprise AI/ML platform.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-platform-engineer-remote/34088/102860576256",
+          "themes": [
+            "AI platforms"
+          ],
+          "skills": [
+            "MLOps",
+            "Platform engineering"
+          ],
+          "region": "Twin Cities",
+          "work_mode": "Remote (U.S.)"
+        },
+        {
+          "id": "optum-2399894",
+          "company": "Optum",
+          "title": "Senior AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build LLM features for knowledge search, summarization, and data extraction.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer/34088/104396725312",
+          "themes": [
+            "AI platforms",
+            "Generative AI"
+          ],
+          "skills": [
+            "Prompt engineering",
+            "LLMs"
+          ],
+          "work_mode": "Remote (U.S.)"
+        },
+        {
+          "id": "optum-2390323",
+          "company": "Optum",
+          "title": "Senior AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Research",
+          "evidence": "Investigate and test AI approaches, then translate promising techniques into working models.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer/34088/104317239264",
+          "themes": [
+            "Applied ML"
+          ],
+          "skills": [
+            "Model evaluation",
+            "Experimentation"
+          ]
+        },
+        {
+          "id": "optum-2394643",
+          "company": "Optum",
+          "title": "Senior AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Develop, deploy, and maintain production ML for healthcare workflows.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer-remote/34088/101702682416",
+          "themes": [
+            "Applied ML",
+            "Healthcare AI"
+          ],
+          "skills": [
+            "Production ML",
+            "Cloud infrastructure"
+          ],
+          "work_mode": "Remote (U.S.)"
+        },
+        {
+          "id": "optum-2390640",
+          "company": "Optum",
+          "title": "Senior AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build cloud AI and automation supporting healthcare operations.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer/34088/103229768992",
+          "themes": [
+            "Healthcare AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Production ML",
+            "Cloud infrastructure"
+          ],
+          "work_mode": "Remote (U.S.)"
+        },
+        {
+          "id": "optum-2392482",
+          "company": "Optum",
+          "title": "Senior AI/ML Engineer",
+          "city": "Eden Prairie",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build and scale secure AI systems using enterprise cloud infrastructure.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-ai-ml-engineer-onsite-in-minnesota/34088/103081288160",
+          "themes": [
+            "AI platforms",
+            "AI governance"
+          ],
+          "skills": [
+            "Cloud infrastructure",
+            "Technical leadership"
+          ],
+          "work_mode": "On-site"
+        },
+        {
+          "id": "optum-2385352",
+          "company": "Optum",
+          "title": "Senior PM, Platform Data & AI",
+          "city": "Eden Prairie",
+          "family": "Product",
+          "evidence": "Own prior authorization data and AI capabilities.",
+          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/sr-product-manager-platform-data-and-ai-remote/34088/103437772928",
+          "themes": [
+            "Healthcare AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Prior authorization",
+            "Data products"
+          ],
+          "region": "Twin Cities"
+        },
+        {
+          "id": "optum-2394666",
+          "company": "Optum",
+          "title": "Senior Technical Product Manager",
+          "city": "Eden Prairie",
+          "family": "Product",
+          "evidence": "Evaluate conversational AI for contact-center workflows.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-technical-product-manager/34088/104404769056",
+          "themes": [
+            "Conversational AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Contact centers",
+            "Conversational AI"
+          ],
+          "region": "Twin Cities"
         },
         {
           "id": "allianz-111294",
@@ -55,24 +479,8 @@
             "Evaluation",
             "RAG",
             "LLMOps"
-          ]
-        },
-        {
-          "id": "optum-2385352",
-          "company": "Optum",
-          "title": "Senior PM, Platform Data & AI",
-          "city": "Eden Prairie",
-          "family": "Product",
-          "evidence": "Own prior authorization data and AI capabilities.",
-          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/sr-product-manager-platform-data-and-ai-remote/34088/103437772928",
-          "themes": [
-            "Healthcare AI",
-            "Workflow automation"
           ],
-          "skills": [
-            "Prior authorization",
-            "Data products"
-          ]
+          "region": "Twin Cities"
         },
         {
           "id": "mortenson-24511",
@@ -89,6 +497,25 @@
           "skills": [
             "Data products",
             "Product discovery"
+          ],
+          "region": "Twin Cities"
+        },
+        {
+          "id": "target-r0000481133",
+          "company": "Target",
+          "title": "Lead Data Scientist, Supply Chain Network Design",
+          "city": "Minneapolis",
+          "region": "Twin Cities",
+          "family": "Data Science",
+          "evidence": "Develop predictive and prescriptive models that improve supply-chain decisions.",
+          "url": "https://corporate.target.com/jobs/w11/33/lead-data-scientist-supply-chain-network-planning-design-applied-ml",
+          "themes": [
+            "Applied ML",
+            "Supply chain AI"
+          ],
+          "skills": [
+            "Optimization",
+            "Predictive modeling"
           ]
         },
         {
@@ -106,59 +533,225 @@
           "skills": [
             "Experimentation",
             "eCommerce"
-          ]
+          ],
+          "region": "Twin Cities",
+          "work_mode": "Remote eligible"
         },
         {
-          "id": "optum-2394666",
+          "id": "optum-2392668",
           "company": "Optum",
-          "title": "Senior Technical Product Manager",
-          "city": "Eden Prairie",
-          "family": "Product",
-          "evidence": "Evaluate conversational AI for contact-center workflows.",
-          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-technical-product-manager/34088/104404769056",
+          "title": "AI/ML Engineer",
+          "city": "Minnetonka",
+          "region": "Twin Cities",
+          "family": "Engineering",
+          "evidence": "Build LLM and retrieval solutions with accuracy checks and cloud inference.",
+          "url": "https://careers.unitedhealthgroup.com/job/minnetonka/ai-ml-engineer/34088/104140218784",
           "themes": [
-            "Conversational AI",
-            "Workflow automation"
+            "Generative AI",
+            "AI governance"
           ],
           "skills": [
-            "Contact centers",
-            "Conversational AI"
+            "RAG",
+            "Inference"
           ]
         },
         {
-          "id": "uhg-2399100",
-          "company": "UnitedHealth Group",
-          "title": "Lead AI/ML Platform Engineer",
-          "city": "Eden Prairie",
+          "id": "optum-2397384",
+          "company": "Optum",
+          "title": "Associate AI/ML Engineer",
+          "city": "Minnetonka",
+          "region": "Twin Cities",
           "family": "Engineering",
-          "evidence": "Lead development on an enterprise AI/ML platform.",
-          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-platform-engineer-remote/34088/102860576256",
+          "evidence": "Build cloud model APIs and validate agentic and traditional ML for Surest.",
+          "url": "https://careers.unitedhealthgroup.com/job/minnetonka/associate-ai-ml-engineer/34088/102526430176",
           "themes": [
-            "AI platforms"
+            "AI agents",
+            "Applied ML"
           ],
           "skills": [
-            "MLOps",
-            "Platform engineering"
-          ]
+            "AWS",
+            "Model APIs"
+          ],
+          "work_mode": "Remote (U.S.)"
         },
         {
-          "id": "target-fde",
-          "company": "Target",
-          "title": "Lead Forward Deployed Engineer, AI Platforms",
-          "city": "Brooklyn Park",
-          "family": "Engineering",
-          "evidence": "Help deliver AI platforms across models, APIs, and ML operations.",
-          "url": "https://corporate.target.com/jobs/w00/43/lead-forward-deployed-engineer-fde-ai-platforms-ml%2C-llms%2C-apis%2C-ml-ops-remote-eligible",
+          "id": "mayo-396635",
+          "company": "Mayo Clinic",
+          "title": "AI/ML Architect",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Architecture",
+          "evidence": "Guide architecture for healthcare AI systems through design and production.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/ai-ml-architect/33647/104010722176",
           "themes": [
+            "Healthcare AI",
             "AI platforms"
           ],
           "skills": [
-            "MLOps",
-            "APIs",
-            "LLMs"
+            "Solution architecture",
+            "Production ML"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-25"
+        },
+        {
+          "id": "mayo-396633",
+          "company": "Mayo Clinic",
+          "title": "AI/ML Engineer",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Build and support production ML using complex healthcare datasets and cloud infrastructure.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/ai-ml-engineer/33647/104010722304",
+          "themes": [
+            "Healthcare AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "Clinical data",
+            "Cloud infrastructure"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-25"
+        },
+        {
+          "id": "mayo-396632",
+          "company": "Mayo Clinic",
+          "title": "Associate AI/ML Engineer",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Develop healthcare models under senior guidance, using sources such as clinical records and imaging.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/associate-ai-ml-engineer/33647/104010722256",
+          "themes": [
+            "Healthcare AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "Clinical data",
+            "Production ML"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-25"
+        },
+        {
+          "id": "mayo-396091",
+          "company": "Mayo Clinic",
+          "title": "Director, Data & AI Enablement and Adoption",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Enablement",
+          "evidence": "Lead workforce adoption of AI and enterprise self-service analytics.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/director-data-and-ai-enablement-and-adoption/33647/103525085424",
+          "themes": [
+            "AI adoption",
+            "AI agents"
+          ],
+          "skills": [
+            "Change management",
+            "Instructional design"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-26"
+        },
+        {
+          "id": "mayo-396621",
+          "company": "Mayo Clinic",
+          "title": "Principal AI/ML Engineer",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Lead multidisciplinary design and deployment of AI in regulated clinical environments.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/principal-ai-ml-engineer/33647/104010722400",
+          "themes": [
+            "Healthcare AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "Production ML",
+            "Technical leadership"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-25"
+        },
+        {
+          "id": "mayo-396625",
+          "company": "Mayo Clinic",
+          "title": "Senior AI/ML Engineer",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Lead complex healthcare AI delivery from design through production.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/senior-ai-ml-engineer/33647/104010722240",
+          "themes": [
+            "Healthcare AI",
+            "Applied ML"
+          ],
+          "skills": [
+            "Production ML",
+            "Technical leadership"
+          ],
+          "work_mode": "Remote (employer-listed)",
+          "closes_on": "2026-12-25"
+        },
+        {
+          "id": "mayo-397176",
+          "company": "Mayo Clinic",
+          "title": "Senior AI/ML Engineer, Shared Services Automation",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Mentor engineers and build AI automation for shared-services workflows.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/sr-ai-ml-engineer-shared-services-automation-remote/33647/104199790112",
+          "themes": [
+            "Workflow automation",
+            "Applied ML"
+          ],
+          "skills": [
+            "Production ML",
+            "Technical leadership"
+          ],
+          "work_mode": "Remote (employer-listed)"
+        },
+        {
+          "id": "mayo-394355",
+          "company": "Mayo Clinic",
+          "title": "Senior Software Engineer, AI Platform",
+          "city": "Rochester",
+          "region": "Greater Minnesota",
+          "family": "Engineering",
+          "evidence": "Build model and agent runtimes, with operational controls and governance.",
+          "url": "https://jobs.mayoclinic.org/job/rochester/senior-software-engineer-ai-platform-engineering/33647/102359411952",
+          "themes": [
+            "AI platforms",
+            "AI agents",
+            "AI governance"
+          ],
+          "skills": [
+            "Kubernetes",
+            "LLMOps"
+          ],
+          "work_mode": "Hybrid; within 100 miles of a Mayo campus"
+        },
+        {
+          "id": "cargill-335431",
+          "company": "Cargill",
+          "title": "Senior Consultant, AI Skills Development",
+          "city": "Wayzata",
+          "region": "Twin Cities",
+          "family": "Enablement",
+          "evidence": "Design and measure workforce training focused on practical AI skills.",
+          "url": "https://careers.cargill.com/en/job/wayzata/senior-consultant-ai-skills-development/23251/101689365760",
+          "themes": [
+            "AI adoption"
+          ],
+          "skills": [
+            "Instructional design",
+            "Program measurement"
           ]
         }
-      ]
+      ],
+      "observed_on": "2026-12-13"
     }
   ]
 }
