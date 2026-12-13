@@ -1,0 +1,164 @@
+{
+  "market": "Minneapolis–St. Paul",
+  "snapshots": [
+    {
+      "week": "2026-12-07",
+      "coverage": "Dec 13 starter sample of employer postings, weighted toward product roles. Not the entire market or a live jobs feed.",
+      "roles": [
+        {
+          "id": "target-r0000481556",
+          "company": "Target",
+          "title": "Senior PM, AI Builder Experience",
+          "city": "Brooklyn Park",
+          "family": "Product",
+          "evidence": "Own AI agents and contextual tools on the internal developer platform.",
+          "url": "https://corporate.target.com/jobs/w15/56/senior-product-manager-ai-builder-experience",
+          "themes": [
+            "AI platforms",
+            "AI agents"
+          ],
+          "skills": [
+            "Developer platforms",
+            "Workflow automation"
+          ]
+        },
+        {
+          "id": "thomson-jreq204286",
+          "company": "Thomson Reuters",
+          "title": "PM, Compliance Products Government",
+          "city": "Eagan",
+          "family": "Product",
+          "evidence": "Own identity, audit, and residency features for an agentic platform.",
+          "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Product-Manager--Compliance-Products-Government_JREQ204286",
+          "themes": [
+            "AI governance",
+            "AI platforms"
+          ],
+          "skills": [
+            "Identity & access",
+            "Audit logging"
+          ]
+        },
+        {
+          "id": "allianz-111294",
+          "company": "Allianz",
+          "title": "PM, AI Platform",
+          "city": "Minneapolis",
+          "family": "Product",
+          "evidence": "Own the common platform for building, evaluating, and operating AI solutions.",
+          "url": "https://careers.allianz.com/global/en/job/111294",
+          "themes": [
+            "AI platforms",
+            "AI governance"
+          ],
+          "skills": [
+            "Evaluation",
+            "RAG",
+            "LLMOps"
+          ]
+        },
+        {
+          "id": "optum-2385352",
+          "company": "Optum",
+          "title": "Senior PM, Platform Data & AI",
+          "city": "Eden Prairie",
+          "family": "Product",
+          "evidence": "Own prior authorization data and AI capabilities.",
+          "url": "https://careers.unitedhealthgroup.com/en/job/eden-prairie/sr-product-manager-platform-data-and-ai-remote/34088/103437772928",
+          "themes": [
+            "Healthcare AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Prior authorization",
+            "Data products"
+          ]
+        },
+        {
+          "id": "mortenson-24511",
+          "company": "Mortenson",
+          "title": "Digital Product Manager",
+          "city": "Minneapolis",
+          "family": "Product",
+          "evidence": "Lead the delivery of analytics and AI-enabled solutions for construction operations.",
+          "url": "https://www.mortenson.com/careers/hq-business-support/digital-product-manager-24511",
+          "themes": [
+            "Applied AI",
+            "Analytics"
+          ],
+          "skills": [
+            "Data products",
+            "Product discovery"
+          ]
+        },
+        {
+          "id": "target-digital",
+          "company": "Target",
+          "title": "Senior PM, Digital eCommerce & Emerging Experiences",
+          "city": "Minneapolis",
+          "family": "Product",
+          "evidence": "Use agentic capabilities to improve the customer shopping experience.",
+          "url": "https://corporate.target.com/jobs/w27/79/sr-product-manager-digital-ecommerce-emerging-experiences-remote-eligible",
+          "themes": [
+            "AI agents",
+            "Applied AI"
+          ],
+          "skills": [
+            "Experimentation",
+            "eCommerce"
+          ]
+        },
+        {
+          "id": "optum-2394666",
+          "company": "Optum",
+          "title": "Senior Technical Product Manager",
+          "city": "Eden Prairie",
+          "family": "Product",
+          "evidence": "Evaluate conversational AI for contact-center workflows.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-technical-product-manager/34088/104404769056",
+          "themes": [
+            "Conversational AI",
+            "Workflow automation"
+          ],
+          "skills": [
+            "Contact centers",
+            "Conversational AI"
+          ]
+        },
+        {
+          "id": "uhg-2399100",
+          "company": "UnitedHealth Group",
+          "title": "Lead AI/ML Platform Engineer",
+          "city": "Eden Prairie",
+          "family": "Engineering",
+          "evidence": "Lead development on an enterprise AI/ML platform.",
+          "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/lead-ai-ml-platform-engineer-remote/34088/102860576256",
+          "themes": [
+            "AI platforms"
+          ],
+          "skills": [
+            "MLOps",
+            "Platform engineering"
+          ]
+        },
+        {
+          "id": "target-fde",
+          "company": "Target",
+          "title": "Lead Forward Deployed Engineer, AI Platforms",
+          "city": "Brooklyn Park",
+          "family": "Engineering",
+          "evidence": "Help deliver AI platforms across models, APIs, and ML operations.",
+          "url": "https://corporate.target.com/jobs/w00/43/lead-forward-deployed-engineer-fde-ai-platforms-ml%2C-llms%2C-apis%2C-ml-ops-remote-eligible",
+          "themes": [
+            "AI platforms"
+          ],
+          "skills": [
+            "MLOps",
+            "APIs",
+            "LLMs"
+          ]
+        }
+      ]
+    }
+  ]
+}
