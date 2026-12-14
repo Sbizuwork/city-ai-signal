@@ -2,9 +2,13 @@
 
 City AI Signal tracks what Minnesota employers are asking people to build or lead with AI. Start statewide, then narrow to Minneapolis proper, the Twin Cities, Greater Minnesota, or an individual city. Each result links back to the employer and explains why it was included.
 
-## Run it
+[Open the live dashboard](https://sbizuwork.github.io/city-ai-signal/) · No login, install, or API key required.
 
-Open the [Replit workspace](https://replit.com/@zedwork11/city-ai-signal) and choose **Run**. Locally, run `python3 -m http.server 3000 --directory public` and open http://localhost:3000. No API keys or dependencies are required. Replit Preview is not a public deployment.
+**Data status:** This is a dated Dec 13, 2026 snapshot, not a live jobs feed. Trend comparisons need more than one comparable observation week.
+
+## Run locally or in Replit
+
+After cloning the repo, run `python3 -m http.server 3000 --directory public` from its root. On that same computer, open `http://localhost:3000`. This address is for local development, not for visitors. To work in Replit, open the [development workspace](https://replit.com/@zedwork11/city-ai-signal) and choose **Run**. GitHub Pages publishes the `public/` folder from `main`.
 
 ## What went into the Dec 13 snapshot
 
