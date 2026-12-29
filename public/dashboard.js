@@ -24,7 +24,7 @@ async function start(){
   function filter(s){return s.roles.filter(r=>inArea(r,$('area').value)&&(!$('family').value||r.family===$('family').value)&&(!$('theme').value||r.themes.includes($('theme').value)));}
   function render(){
     const s=history.find(x=>x.week===$('week').value), rows=filter(s);
-    $('coverage').textContent=s.coverage;
+    $('coverage').textContent='Observed '+s.observed_on+' · '+s.coverage;
     $('roles').textContent=rows.length;$('companies').textContent=tags(rows,'company').length;$('themes').textContent=tags(rows,'themes').length;
     ranked('themesList',counts(rows,'themes'),rows.length);ranked('skillsList',counts(rows,'skills'),rows.length);ranked('employersList',counts(rows,'company'),rows.length);
     // Show observed counts, not changes in vacancies. Bigger coverage can raise the count on its own.
@@ -36,4 +36,4 @@ async function start(){
   }
   for(const id of ['week','area','family','theme'])$(id).addEventListener('change',render);render();
 }
-start().catch(()=>{$('coverage').textContent='Could not load the data. Start the web preview and check data.json.';});
+start().catch(()=>{$('coverage').textContent='Could not load the dated snapshot. Try reloading, or inspect the source dataset in the project repository.';});
