@@ -7,7 +7,7 @@ const meter=(n,max)=>{const m=el('meter');m.min=0;m.max=Math.max(max,1);m.value=
 const options=(id,values)=>{for(const v of values){const o=el('option',v);o.value=v;$(id).append(o);}};
 const ranked=(id, pairs, max)=>{$(id).replaceChildren();if(!pairs.length)$(id).append(el('p','No matches.','muted'));for(const [k,n] of pairs.slice(0,8)){const d=el('div',null,'barrow');const label=el('div');label.append(el('span',k),el('strong',n));d.append(label,meter(n,max));$(id).append(d);}};
 async function start(){
-  const resp=await fetch('data.json');if(!resp.ok)throw Error('Could not load snapshots');
+  const resp=await fetch('data.json?schema=2',{cache:'no-cache'});if(!resp.ok)throw Error('Could not load snapshots');
   const data=await resp.json();const history=data.snapshots;
   const combined=history.flatMap(s=>s.roles);
   $('market').textContent=data.market;
