@@ -3,7 +3,8 @@
   "snapshots": [
     {
       "week": "2026-12-07",
-      "coverage": "Dec 13 statewide scan of employer postings. Locations are employer-listed and include remote-eligible roles. Twin Cities and Rochester employers dominate this sample; this is not a census or live feed.",
+      "observed_on": "2026-12-13",
+      "coverage": "Statewide scan of public employer postings. Locations are employer-listed and include remote-eligible roles. Twin Cities and Rochester employers dominate this sample; this is not a census or live feed.",
       "roles": [
         {
           "id": "target-r0000454429",
@@ -332,7 +333,7 @@
             "Platform engineering"
           ],
           "region": "Twin Cities",
-          "work_mode": "Remote (U.S.)"
+          "work_mode": "U.S. remote; Minneapolis-area hires in office 4+ days/week"
         },
         {
           "id": "optum-2399894",
@@ -387,7 +388,7 @@
             "Production ML",
             "Cloud infrastructure"
           ],
-          "work_mode": "Remote (U.S.)"
+          "work_mode": "U.S. remote; Minneapolis-area hires in office 4+ days/week"
         },
         {
           "id": "optum-2390640",
@@ -519,7 +520,7 @@
           ]
         },
         {
-          "id": "target-digital",
+          "id": "target-r0000482779",
           "company": "Target",
           "title": "Senior PM, Digital eCommerce & Emerging Experiences",
           "city": "Minneapolis",
@@ -750,8 +751,7 @@
             "Program measurement"
           ]
         }
-      ],
-      "observed_on": "2026-12-13"
+      ]
     }
   ]
 }
